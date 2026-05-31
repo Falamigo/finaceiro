@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finançamigo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <h1>Finançamigo</h1>
+            <p>Seu Ajudante Financeiro Inteligente</p>
+        </header>
+
+        <div class="container">
+            <!-- Sidebar -->
+            <nav class="sidebar">
+                <button class="nav-btn active" onclick="showTab('assistant')">Ajudante</button>
+                <button class="nav-btn" onclick="showTab('dashboard')">Resumo</button>
+                <button class="nav-btn" onclick="showTab('debts')">Dívidas</button>
+                <button class="nav-btn" onclick="showTab('entries')">Entradas</button>
+                <button class="nav-btn" onclick="showTab('tips')">Dicas</button>
+            </nav>
+
+            <!-- Main Content -->
+            <main class="main-content" id="main-content">
+                <!-- Content loaded by JS -->
+            </main>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
